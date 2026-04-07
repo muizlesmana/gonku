@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+}
+
+.calculator {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 350px; /* Ukuran maksimal di desktop */
+}
+
+/* Responsif: Sedikit lebih lebar di HP jika diperlukan */
+@media (max-width: 400px) {
+    .calculator {
+        max-width: 90%;
+    }
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 2rem;
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border-radius: 12px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Warna Khusus */
+.btn-op { color: #ff9500; font-weight: bold; }
+.btn-alt { color: #a5a5a5; }
+.btn-equal { 
+    background-color: #ff9500; 
+    grid-row: span 2; 
+    height: auto; 
+}
+.btn-equal:hover { background-color: #e68600; }
+.btn-zero { grid-column: span 1; }
